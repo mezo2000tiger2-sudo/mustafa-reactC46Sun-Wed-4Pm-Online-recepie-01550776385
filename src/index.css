@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@plugin './hero.js';
+@source '../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
+
+@utility font-comic{
+    font-family: "Comic Neue", cursive;
+}
+@utility font-pacifico{
+    font-family: "Pacifico", cursive;
+}
+
+.active{
+    @apply text-white font-comic bg-orange-400 shadow-lg shadow-orange-300 border-none
+}
